@@ -1,0 +1,1 @@
+Add your exploratory analysis notebook here. The executable training workflow is in `main.py` and `src/train.py` so the project can run without notebook-specific setup.
