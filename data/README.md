@@ -1,0 +1,1 @@
+The dataset is downloaded automatically on first run. Generated CSV data is excluded from Git by `.gitignore`.
